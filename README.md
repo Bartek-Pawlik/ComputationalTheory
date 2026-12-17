@@ -11,6 +11,9 @@ Everything is in `problems.ipynb`, with one section per problem. Each section ex
 | 1 | Representing SHA-256 data in Python covering 32-bit words, messages, blocks, the final hash and big-endian integers. |
 | 2 | The six SHA-256 bitwise functions (`Ch`, `Maj`, `Sigma0`, `Sigma1`, `sigma0`, `sigma1`), using NumPy 32-bit unsigned integers. |
 | 3 | Generating the 64 SHA-256 round constants from the cube roots of the first 64 primes, and checking them against the standard. |
+| 4 | Padding a message and parsing it into 512-bit blocks of sixteen 32-bit words with a `block_parse()` generator. |
+| 5 | The SHA-256 compression function, with the 64-word message schedule and 64 rounds. |
+| 6 | The complete `sha256()` function, tested against Python's `hashlib`. |
 
 ## Repository contents
 
